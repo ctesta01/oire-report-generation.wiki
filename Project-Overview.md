@@ -1,5 +1,3 @@
-### Welcome to the oire-report-generation wiki!
-
 The oire-report-generation project uses `R`, LaTeX, and will soon include Visual Basic / docx macros. In specific, the project makes great use of the `R` package Knitr to programmatically create reports from Qualtrics survey data. 
 
 A walkthrough of the process: 
